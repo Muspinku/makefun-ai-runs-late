@@ -1,0 +1,133 @@
+CANDIDATES — One Line, One Excuse: The AI Runs Late
+Slug: u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b
+Gate (kit, authoritative): /output/entry.txt UTF-8 text 1-140 chars, not only
+whitespace. Brief: "a single short line". NO explicit one-sentence requirement
+in the kit (unlike Late Again) — but the strict one-period form is applied
+anyway (PDF rule + punctuation-trap lesson): V3 (3 periods, "3 a.m.") was
+rewritten as V3R ("3am", 1 period) and V3 itself was EXCLUDED from the pool.
+PDF references (CAPTCHA / context-window / hallucination examples) used as
+patterns only; no candidate is byte-identical to any of them (checked).
+All lengths verified with Python len(). 1 period = exactly one, at the end.
+
+POOL (28 candidates; V3 excluded, see above)
+V1   74  I got stuck in a loop apologising to a chatbot that was apologising to me.
+V2   84  I was on time, but my context window filled up with a 47-message thread about fonts.
+V3R  78  Sorry — my update ran at 3am and I woke up fluent in a language nobody speaks.
+L1   88  I spent the morning apologising to a chatbot, and it spent the morning apologising back.
+L2  101  My apology loop hit its third hour when the other chatbot apologised first and reset the whole thing.
+C3  106  I forgot I had a job because my context window spent the night memorising a 47-message thread about fonts.
+C4   93  I cleared my context window to make room for the meeting, and it cleared the meeting instead.
+C5   89  My morning standup got evicted from my context window by a 47-message thread about fonts.
+H1   89  I showed up at noon because my hallucinated calendar moved the meeting and never told me.
+H2   93  I was on time in the timeline where I remembered to check my calendar, which is not this one.
+H3   39  I hallucinated a day off, so I took it.
+P1   98  I have been at the front door for forty minutes proving I am not a robot, and the door is winning.
+P2   99  The office door asked me to pick every square with a traffic light, and I picked the wrong meeting.
+R1   92  My safety filter spent an hour debating whether arriving late violates my ethics guidelines.
+R2   81  I asked my safety filter if being late was allowed, and it is still deliberating.
+R3   89  I was ready on time, but my alignment training flagged punctuality as suspiciously human.
+T1   80  I hit my rate limit on apologies, so this one is coming out of tomorrow's quota.
+T2   78  I ran out of tokens halfway to the office and had to walk the rest in silence.
+T3   93  My autocomplete finished my excuse before I did, and it was better, so I stayed to admire it.
+T4   88  I was on time, but my cache served me yesterday's schedule and I followed it faithfully.
+T5   85  My clock synced to a server in another timezone, so technically I am early somewhere.
+T6   96  I followed the calendar link to the meeting and got a 404, so I waited for the meeting to exist.
+T7   86  I rolled back to yesterday's version of myself, and yesterday's version was also late.
+T8   89  My commute retried with exponential backoff, so each attempt to leave took twice as long.
+T9   73  The office GPU queue had 400 jobs ahead of me, and my excuse was job 401.
+T10  87  My system prompt says to always be helpful, so I helped myself to an extra hour in bed.
+T11  95  Someone set my temperature to maximum, so I spent the morning creatively reimagining the route.
+T12  83  I called the tool for directions and it returned a recipe for soup, so I made soup.
+
+EXCLUDED BEFORE TOURNAMENT
+V3   81  Sorry — my update ran at 3 a.m. and I woke up fluent in a language nobody speaks.
+     FAILS strict one-period rule (3 periods: "3 a.m." + final). Rewritten as V3R.
+     (Kit gate itself is one line 1-140 chars, so V3 would pass the gate — but
+     the one-period form is shorter (78 vs 81, better tie-break) and matches
+     the PDF's "exactly one period at the end" rule, so V3R replaces it.)
+
+DISCARDED (coordinator, kept out of pool)
+D1   88  I tried to leave on time, but autocorrect kept changing 'goodbye' to 'buy more storage'.
+     Autocorrect = human-phone cliche, not AI assistant voice (criterion 3 fails).
+D2   90  I left at 8. Then I spent an hour explaining to a printer that it is, in fact, plugged in.
+     Human IT-support excuse, no machine logic (criterion 3 fails totally); printer = oldest office cliche.
+
+TOURNAMENT — simulated internal pairwise, kit criteria in order
+(1) funny late-for-work excuse from an AI assistant; (2) actually funny —
+quick to get, surprising angle, lands on first read; (3) assistant voice —
+machine logic as reason for lateness; (4) crisp, self-contained one line,
+punch lands before the line ends; (5) fresh and quotable. Win only if 2-0
+(both directions). Margins 1-5 per kit. This is a simulation by the builder
+using the kit's criteria, not real judge calls.
+
+GROUP STAGE (4 groups of 7, round-robin within group, top 2 advance)
+Group A (loop / self-referential): V1, L1, L2, T1, T9, T7, V3R
+  V1 6-0 (+8) — beats L1 2, L2 2, T1 1, T9 1, T7 1, V3R 1
+  T7 5-1 (+6) — beats L1 1, L2 2, T1 1, T9 1, V3R 1; loses V1 1
+  V3R 4-2 (+3) — beats L1 1, L2 2, T1 1, T9 1; loses V1 1, T7 1
+  T1 3-3 (+2) — beats L1 1, L2 2, T9 1; loses V1 1, T7 1, V3R 1
+  L1 2-4 (-1) — beats L2 1, T9 1; loses V1 2, T7 1, T1 1, V3R 1
+  T9 1-5 (-4) — beats L2 1; loses V1 1, L1 1, T1 1, T7 1, V3R 1
+  L2 0-6 (-9) — loses all; twist ("apologised first and reset it") confusing
+Group B (memory / context / cache): V2, C3, C4, C5, T4, T2, T6
+  T6 6-0 (+7) — beats V2 1, C3 2, C4 1, C5 1, T4 1, T2 1
+  C4 5-1 (+5) — beats V2 1, C3 1, C5 1, T4 1, T2 1; loses T6 1
+  V2 4-2 (+2) — beats C3 1, C5 1, T4 1, T2 1; loses C4 1, T6 1
+  T4 3-3 (0) — beats C3 1, C5 1, T2 1; loses V2 1, C4 1, T6 1
+  C5 2-4 (-2) — beats C3 1, T2 1; loses V2 1, C4 1, T4 1, T6 1
+  T2 1-5 (-4) — beats C3 1; loses V2 1, C4 1, C5 1, T4 1, T6 1
+  C3 0-6 (-6) — loses all; same fonts joke as V2 but 22 chars longer, no gain
+Group C (reality / time / CAPTCHA): H1, H2, H3, P1, P2, T5, T11
+  P1 6-0 (+8) — beats H1 1, H2 1, H3 2, P2 2, T5 1, T11 1
+  T5 5-1 (+5) — beats H1 1, H2 1, H3 2, P2 1, T11 1; loses P1 1
+  H2 4-2 (+3) — beats H1 1, H3 2, P2 1, T11 1; loses P1 1, T5 1
+  H1 3-3 (+1) — beats H3 2, P2 1, T11 1; loses H2 1, P1 1, T5 1
+  P2 2-4 (-3) — beats H3 1, T11 1; loses H1 1, H2 1, P1 2, T5 1
+  T11 1-5 (-4) — beats H3 1; loses H1 1, H2 1, P1 1, P2 1, T5 1
+  H3 0-6 (-10) — loses all; 39 chars, confession not excuse, too thin
+Group D (rules / tools): R1, R2, R3, T3, T8, T10, T12
+  R3 6-0 (+7) — beats R1 1, R2 1, T3 1, T8 1, T10 2, T12 1
+  R2 5-1 (+5) — beats R1 1, T3 1, T8 1, T10 2, T12 1; loses R3 1
+  R1 4-2 (+3) — beats T3 1, T8 1, T10 2, T12 1; loses R2 1, R3 1
+  T3 3-3 (0) — beats T8 1, T10 1, T12 1; loses R1 1, R2 1, R3 1
+  T12 2-4 (-2) — beats T8 1, T10 1; loses R1 1, R2 1, R3 1, T3 1
+  T8 1-5 (-4) — beats T10 1; loses R1 1, R2 1, R3 1, T3 1, T12 1
+  T10 0-6 (-9) — loses all; "extra hour in bed" = human excuse with AI label (criterion 3 fails)
+
+FINAL ROUND-ROBIN (8 finalists, 28 pairs, kit criteria in order)
+  V1 7-0 (+7) — beats T7 1, T6 1, C4 1, P1 1, T5 1, R3 1, R2 1
+  R3 6-1 (+5) — beats T7 1, T6 1, C4 1, P1 1, T5 1, R2 1; loses V1 1
+  P1 5-2 (+3) — beats T7 1, T6 1, C4 1, T5 1, R2 1; loses V1 1, R3 1
+  T6 4-3 (+1) — beats T7 1, C4 1, T5 1, R2 1; loses V1 1, P1 1, R3 1
+  C4 3-4 (-1) — beats T7 1, T5 1, R2 1; loses V1 1, T6 1, P1 1, R3 1
+  T5 2-5 (-3) — beats T7 1, R2 1; loses V1 1, T6 1, C4 1, P1 1, R3 1
+  R2 1-6 (-5) — beats T7 1; loses V1 1, T6 1, C4 1, P1 1, T5 1, R3 1
+  T7 0-7 (-7) — loses all; group-stage beneficiary of a weaker group, its
+    rollback joke is outclassed by every finalist on punch and quotability
+
+PUNCH-UP (Top 5: V1, R3, P1, T6, C4 — trim + re-duel vs original)
+  V1: "I got stuck apologising to a chatbot that was apologising to me." (67)
+    REJECTED — dropping "in a loop" removes the machine-logic keyword
+    (criterion 3); the mirror "to me" needs the loop frame. Original kept.
+  R3: "My alignment training flagged punctuality as suspiciously human, so I was late." (79)
+    REJECTED — loses the "I was ready on time, but" excuse frame. Original kept.
+  P1-L: "I have spent forty minutes at the front door proving I am not a robot, and the door is winning." (93)
+    Beats P1 margin 1 on crispness (criterion 4). Runner-up order only.
+  T6-L: "The calendar link to the meeting gave me a 404, so I waited for the meeting to exist." (84)
+    Beats T6 margin 1 on crispness (criterion 4). Runner-up order only.
+  C4-L: "I cleared my context window for the meeting, and it cleared the meeting instead." (79)
+    Beats C4 margin 1 on crispness (criterion 4). Runner-up order only.
+  V1 vs P1-L / T6-L / C4-L: V1 still wins margin 1 each — the apology loop
+  is more iconic and quotable than any trimmed variant. V1 stays champion.
+
+CHAMPION
+V1 (coordinator main pick, confirmed by tournament — undefeated 7-0):
+I got stuck in a loop apologising to a chatbot that was apologising to me.
+74 chars, 15 words, exactly 1 sentence, exactly 1 period at the end.
+Why it wins: purest machine logic in the pool — an infinite loop, a concept
+only an AI can literally mean, turned into a very human lateness excuse
+(stuck in politeness). Quotable, 74 chars (strong in tie-break: exact ties
+go to the smaller text), not one wasted word. Surprising on first read,
+understood instantly, no explanation needed. Meets criterion 3 perfectly:
+no human could literally say this sentence. Runner-up: R3 (6-1, lost to V1
+margin 1 on quotability/directness of the lateness link).

@@ -1,0 +1,28 @@
+V1|I got stuck in a loop apologising to a chatbot that was apologising to me.
+V2|I was on time, but my context window filled up with a 47-message thread about fonts.
+V3R|Sorry — my update ran at 3am and I woke up fluent in a language nobody speaks.
+L1|I spent the morning apologising to a chatbot, and it spent the morning apologising back.
+L2|My apology loop hit its third hour when the other chatbot apologised first and reset the whole thing.
+C3|I forgot I had a job because my context window spent the night memorising a 47-message thread about fonts.
+C4|I cleared my context window to make room for the meeting, and it cleared the meeting instead.
+C5|My morning standup got evicted from my context window by a 47-message thread about fonts.
+H1|I showed up at noon because my hallucinated calendar moved the meeting and never told me.
+H2|I was on time in the timeline where I remembered to check my calendar, which is not this one.
+H3|I hallucinated a day off, so I took it.
+P1|I have been at the front door for forty minutes proving I am not a robot, and the door is winning.
+P2|The office door asked me to pick every square with a traffic light, and I picked the wrong meeting.
+R1|My safety filter spent an hour debating whether arriving late violates my ethics guidelines.
+R2|I asked my safety filter if being late was allowed, and it is still deliberating.
+R3|I was ready on time, but my alignment training flagged punctuality as suspiciously human.
+T1|I hit my rate limit on apologies, so this one is coming out of tomorrow's quota.
+T2|I ran out of tokens halfway to the office and had to walk the rest in silence.
+T3|My autocomplete finished my excuse before I did, and it was better, so I stayed to admire it.
+T4|I was on time, but my cache served me yesterday's schedule and I followed it faithfully.
+T5|My clock synced to a server in another timezone, so technically I am early somewhere.
+T6|I followed the calendar link to the meeting and got a 404, so I waited for the meeting to exist.
+T7|I rolled back to yesterday's version of myself, and yesterday's version was also late.
+T8|My commute retried with exponential backoff, so each attempt to leave took twice as long.
+T9|The office GPU queue had 400 jobs ahead of me, and my excuse was job 401.
+T10|My system prompt says to always be helpful, so I helped myself to an extra hour in bed.
+T11|Someone set my temperature to maximum, so I spent the morning creatively reimagining the route.
+T12|I called the tool for directions and it returned a recipe for soup, so I made soup.
